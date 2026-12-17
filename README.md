@@ -2,6 +2,10 @@
 
 Repositório central de provas de concursos públicos (Câmaras e Prefeituras Municipais brasileiras), extraídas integralmente de PDFs e reorganizadas em Markdown, com questões autossuficientes e material de apoio repetido em cada questão.
 
+## Para que serve
+
+Estudar para concursos lendo a prova inteira em texto (Markdown), sem depender do PDF original: cada questão já traz junto o texto de apoio e as imagens de que precisa, então dá para ler, buscar por palavra, copiar questões para revisão e usar o material com ferramentas de IA. A pasta `ferramenta/` guarda o processo e os scripts (Python) para transformar novas provas em PDF nesse mesmo padrão e validar o resultado. O `RELATORIO_AUDITORIA_FINAL.md`, na raiz, registra a auditoria do acervo.
+
 ## Estrutura
 
 ```
